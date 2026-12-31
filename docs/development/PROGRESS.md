@@ -1,6 +1,6 @@
 # Build Progress — Satr (سطر)
 
-Tracks progress against `01-MARKDOWN-EDITOR-AUTONOMOUS-BUILD-v2.md` (the spec).
+Tracks progress against `BUILD_SPEC.md` (the spec).
 Updated and committed after every major step.
 
 ## Request summary
